@@ -1,4 +1,4 @@
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ![text-to-image](https://github.com/user-attachments/assets/add813e6-71aa-4146-9bdd-9f63bd81efb8)
+![text-to-image](https://github.com/user-attachments/assets/add813e6-71aa-4146-9bdd-9f63bd81efb8)
 
 # Installation Guide
 
