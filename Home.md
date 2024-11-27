@@ -1,6 +1,6 @@
-Welcome to the FilmFolio wiki!
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ![text-to-image](https://github.com/user-attachments/assets/add813e6-71aa-4146-9bdd-9f63bd81efb8)
 
-## Installation Guide
+# Installation Guide
 
 ## Prerequisites
 Before you begin, ensure you have met the following requirements:
@@ -127,13 +127,13 @@ After starting the server, open the following URL in your browser:
       http://127.0.0.1:8000/
     
    
-# Docker Installation Guide
+## Docker Installation Guide
 
 Follow these steps to install Docker on your system and run the project.
 
 ---
 
-## **Installing Docker**
+**Installing Docker**
 
 ### **For Windows**
 
